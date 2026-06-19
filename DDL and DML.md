@@ -176,7 +176,6 @@ select \* from employee where department = 'IT';
 
 
 
-**Provide the complete DDL and DML commands used to create, populate, and query the database, along with sample output for each query.**
 
 
 
