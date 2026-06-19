@@ -180,11 +180,7 @@ select \* from employee where department = 'IT';
 
 
 
-DML Commands
 
-INSERT
-
-UPDATE
 
 DELETE
 
